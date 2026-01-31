@@ -1,0 +1,4 @@
+﻿  SolucionSumaArreglosParalela_A01797415.cpp
+C:\Users\raulh\OneDrive\Documentos\Maestria Raul\Computo en la nube\Semana 3\SolucionSumaArreglosParalela_RHA\SumaArreglosParalela_A01797415\SolucionSumaArreglosParalela_A01797415\SolucionSumaArreglosParalela_A01797415.cpp(33,18): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+C:\Users\raulh\OneDrive\Documentos\Maestria Raul\Computo en la nube\Semana 3\SolucionSumaArreglosParalela_RHA\SumaArreglosParalela_A01797415\SolucionSumaArreglosParalela_A01797415\SolucionSumaArreglosParalela_A01797415.cpp(34,24): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  SolucionSumaArreglosParalela_A01797415.vcxproj -> C:\Users\raulh\OneDrive\Documentos\Maestria Raul\Computo en la nube\Semana 3\SolucionSumaArreglosParalela_RHA\SumaArreglosParalela_A01797415\x64\Debug\SolucionSumaArreglosParalela_A01797415.exe

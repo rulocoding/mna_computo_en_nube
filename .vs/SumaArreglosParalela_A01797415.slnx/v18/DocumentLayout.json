@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\raulh\\OneDrive\\Documentos\\Maestria Raul\\Computo en la nube\\Semana 3\\SolucionSumaArreglosParalela_RHA\\SumaArreglosParalela_A01797415\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{61303B59-DA1A-470A-B455-CA9508D65A44}|SolucionSumaArreglosParalela_A01797415\\SolucionSumaArreglosParalela_A01797415.vcxproj|C:\\Users\\raulh\\OneDrive\\Documentos\\Maestria Raul\\Computo en la nube\\Semana 3\\SolucionSumaArreglosParalela_RHA\\SumaArreglosParalela_A01797415\\SolucionSumaArreglosParalela_A01797415\\SolucionSumaArreglosParalela_A01797415.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{61303B59-DA1A-470A-B455-CA9508D65A44}|SolucionSumaArreglosParalela_A01797415\\SolucionSumaArreglosParalela_A01797415.vcxproj|solutionrelative:SolucionSumaArreglosParalela_A01797415\\SolucionSumaArreglosParalela_A01797415.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SolucionSumaArreglosParalela_A01797415.cpp",
+              "DocumentMoniker": "C:\\Users\\raulh\\OneDrive\\Documentos\\Maestria Raul\\Computo en la nube\\Semana 3\\SolucionSumaArreglosParalela_RHA\\SumaArreglosParalela_A01797415\\SolucionSumaArreglosParalela_A01797415\\SolucionSumaArreglosParalela_A01797415.cpp",
+              "RelativeDocumentMoniker": "SolucionSumaArreglosParalela_A01797415\\SolucionSumaArreglosParalela_A01797415.cpp",
+              "ToolTip": "C:\\Users\\raulh\\OneDrive\\Documentos\\Maestria Raul\\Computo en la nube\\Semana 3\\SolucionSumaArreglosParalela_RHA\\SumaArreglosParalela_A01797415\\SolucionSumaArreglosParalela_A01797415\\SolucionSumaArreglosParalela_A01797415.cpp",
+              "RelativeToolTip": "SolucionSumaArreglosParalela_A01797415\\SolucionSumaArreglosParalela_A01797415.cpp",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAB4AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-31T02:38:19.816Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
